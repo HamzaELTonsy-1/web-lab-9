@@ -1,0 +1,15 @@
+{
+  "name": "cse343-lab9-course-api",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 9 - Course Management API using Express, MongoDB, Mongoose, and Express Router",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
